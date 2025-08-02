@@ -1,0 +1,51 @@
+name: pp
+description: Displaying a list of popular people (actors, directors ..etc) with infinite scrolling.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # UI
+  cached_network_image: ^3.4.1
+  flutter_rating_bar: ^4.0.1
+  fluttertoast: ^8.2.12
+
+  # Remote API
+  dio: ^5.8.0+1
+  internet_connection_checker: ^3.0.1
+  json_annotation: ^4.9.0
+
+  # Value equality
+  equatable: ^2.0.7
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+
+  # Functional programming thingies
+  dartz: ^0.10.1
+
+  # Other
+  intl: ^0.20.2
+  permission_handler: ^12.0.1
+  flutter_image_gallery_saver: ^0.0.2
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+  json_serializable: ^6.10.0
+  build_runner: ^2.6.0
+
+
+flutter:
+  uses-material-design: true
